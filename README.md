@@ -53,6 +53,7 @@ Transparency note: the first two entries are sites maintained by the list owner.
 - [Buckshot Roulete](https://ubghyper.github.io/games/Buckshot-Roulete.html) - Puzzle game to play in short sessions.
 - [Kindergarten](https://ubghyper.github.io/games/Kindergarten.html) - Puzzle game to play in short sessions.
 - [Wordle](https://ubghyper.github.io/games/Wordle.html) - Puzzle game to play in short sessions.
+- [WordJump](https://wordjump.fun/) - Free daily word ladder: change one letter at a time to climb from the start word to the target word.
 - [Bad Ice Cream](https://ubghyper.github.io/games/Bad-Ice-Cream.html) - Puzzle game to play in short sessions.
 - [Hextris](https://ubghyper.github.io/games/Hextris.html) - Puzzle game to play in short sessions.
 - [Gladihoppers](https://ubghyper.github.io/games/Gladihoppers.html) - Puzzle game to play in short sessions.
