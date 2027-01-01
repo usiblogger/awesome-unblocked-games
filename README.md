@@ -158,6 +158,7 @@ Transparency note: the first two entries are sites maintained by the list owner.
 ## Classic / Retro
 
 - [ccgame](https://ccgame.top) - 500+ classic console games playable in the browser, with cheat codes. Maintained by us.
+- [Chronicles of the Early Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.en.html) - Unofficial multi-platform port of an old phone role-playing game, playable online or as a download, with HD remasters, bug fixes and new content.
 - [crazyretrogame](https://crazyretrogame.com) - Retro games across many platforms and languages, with one-click cheats. Maintained by us.
 - [Crazy Cattle3d](https://ubghyper.github.io/games/CrazyCattle3d.html) - Retro-style browser game.
 - [Sonic Exe](https://ubghyper.github.io/games/SonicExe.html) - Retro-style browser game.
